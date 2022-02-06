@@ -1,3 +1,14 @@
+### Lock Tool
+![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/lock_tool.png)
+```
+XXA
+XSX
+SXX
+```
+- X = Air/nothing
+- A = Amethyst Shard
+- S = Stick
+
 ### Glow Berry
 ![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/glow_berry.png)
 ```
