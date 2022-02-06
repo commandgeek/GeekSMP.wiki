@@ -4,8 +4,8 @@
 GBG
  G
 ```
-G = Glowstone Dust
-B = Sweet Berry
+- G = Glowstone Dust
+- B = Sweet Berry
 
 ### Heart of the Sea
 ```
@@ -13,6 +13,6 @@ LSL
 SNS
 LSL
 ```
-L = Sea Lantern
-S = Prismarine Shard
-N = Nether Star
+- L = Sea Lantern
+- S = Prismarine Shard
+- N = Nether Star
