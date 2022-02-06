@@ -1,15 +1,16 @@
 ### Glow Berry
+![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/glow_berry.png)
 ```
- G 
+XGX
 GBG
- G
+XGX
 ```
+- X = Air/nothing
 - G = Glowstone Dust
 - B = Sweet Berry
 
-![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/glow_berry.png)
-
 ### Heart of the Sea
+![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/heart_of_the_sea.png)
 ```
 LSL
 SNS
@@ -18,5 +19,3 @@ LSL
 - L = Sea Lantern
 - S = Prismarine Shard
 - N = Nether Star
-
-![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/heart_of_the_sea.png)
