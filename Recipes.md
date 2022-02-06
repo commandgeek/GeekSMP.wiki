@@ -1,4 +1,4 @@
-### Lock Tool
+## Lock Tool
 ![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/lock_tool.png)
 ```
 XXA
@@ -9,7 +9,7 @@ SXX
 - A = Amethyst Shard
 - S = Stick
 
-### Glow Berry
+## Glow Berry
 ![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/glow_berry.png)
 ```
 XGX
@@ -20,7 +20,7 @@ XGX
 - G = Glowstone Dust
 - B = Sweet Berry
 
-### Heart of the Sea
+## Heart of the Sea
 ![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/heart_of_the_sea.png)
 ```
 LSL
