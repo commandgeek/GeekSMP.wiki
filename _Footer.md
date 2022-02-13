@@ -14,6 +14,7 @@
 [discord]: https://discord.gg/Ft6YB6yjAC
 
 > © 2021 - 2022 GeekSMP Team
+>
 > Thank you for playing.
 >
 > **[CommandGeek]** | **[GeekSMP Map]**
