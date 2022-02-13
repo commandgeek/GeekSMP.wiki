@@ -13,7 +13,7 @@
 [discordImg]: https://img.shields.io/discord/882209201701650452.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://discord.gg/Ft6YB6yjAC
 
-> © 2021 - 2022 GeekSMP Team  
+> © 2021 - 2022 **GeekSMP Team**  
 > Thank you for playing.
 >
 > **[CommandGeek]** | **[GeekSMP Map]**
