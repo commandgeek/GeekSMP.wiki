@@ -1,4 +1,6 @@
-![geeksmp](https://user-images.githubusercontent.com/25808801/153735230-c55aaabf-6857-4734-bafc-c7a7adef4590.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25808801/153735230-c55aaabf-6857-4734-bafc-c7a7adef4590.png" alt="GeekSMP">
+</p>
 
 [[Home]]
 
