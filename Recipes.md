@@ -5,9 +5,9 @@ XXA
 XSX
 SXX
 ```
-- X = Air/nothing
-- A = Amethyst Shard
-- S = Stick
+- `X` = Air/nothing
+- `A` = Amethyst Shard
+- `S` = Stick
 
 ## Glow Berry
 ![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/glow_berry.png)
@@ -16,9 +16,9 @@ XGX
 GBG
 XGX
 ```
-- X = Air/nothing
-- G = Glowstone Dust
-- B = Sweet Berry
+- `X` = Air/nothing
+- `G` = Glowstone Dust
+- `B` = Sweet Berry
 
 ## Heart of the Sea
 ![](https://us-east-1.tixte.net/uploads/img.srnyx.xyz/heart_of_the_sea.png)
@@ -27,6 +27,6 @@ LSL
 SNS
 LSL
 ```
-- L = Sea Lantern
-- S = Prismarine Shard
-- N = Nether Star
+- `L` = Sea Lantern
+- `S` = Prismarine Shard
+- `N` = Nether Star
