@@ -1,4 +1,3 @@
-```yml
 - "chest"
 - "trapped_chest"
 - "barrel"
@@ -27,4 +26,3 @@
 - "stone_pressure_plate"
 - "heavy_weighted_pressure_plate"
 - "light_weighted_pressure_plate"
-```
