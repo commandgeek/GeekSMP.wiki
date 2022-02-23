@@ -9,3 +9,5 @@
   - [[Lock Tool|Recipes#lock-tool]]
   - [[Glow Berry|Recipes#glow-berry]]
   - [[Heart of the Sea|Recipes#heart-of-the-sea]]
+- **Locking**
+  - [[Lockable Blocks]]
