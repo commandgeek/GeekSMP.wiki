@@ -5,7 +5,7 @@
 - `dropper`
 - `dispenser`
 - `hopper`
-- All buttons
+- **All buttons**
   - `stone_button`
   - `oak_button`
   - `birch_button`
@@ -15,7 +15,7 @@
   - `warped_button`
   - `crimson_button`
   - `polished_blackstone_button`
-- All pressure plates
+- **All pressure plates**
   - `acacia_pressure_plate`
   - `birch_pressure_plate`
   - `warped_pressure_plate`
