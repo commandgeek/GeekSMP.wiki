@@ -9,5 +9,6 @@ If you think something should be added/changed/removed from the wiki please cont
   - [[Lock Tool|Recipes#lock-tool]]
   - [[Glow Berry|Recipes#glow-berry]]
   - [[Heart of the Sea|Recipes#heart-of-the-sea]]
+  - [[Bad Omen Potion|Recipes#bad-omen-potion]]
 - **Locking**
   - [[Lockable Blocks]]
