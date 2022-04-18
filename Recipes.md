@@ -30,3 +30,14 @@ LSL
 - `L` = Sea Lantern
 - `S` = Prismarine Shard
 - `N` = Nether Star
+
+## Bad Omen Potion
+![](https://srnyx-needs.to-sleep.xyz/r/chrome_uG1OVnatUT.png)
+```
+EGE
+GBG
+EGE
+```
+- `E` = Emerald Block
+- `G` = Gold Ingot
+- `B` = Glass Bottle
