@@ -5,6 +5,26 @@
 - `dropper`
 - `dispenser`
 - `hopper`
+- **All doors**
+  - `acacia_door`
+  - `birch_door`
+  - `warped_door`
+  - `crimson_door`
+  - `oak_door`
+  - `dark_oak_door`
+  - `jungle_door`
+  - `spruce_door`
+  - `iron_door`
+- **All trapdoors**
+  - `acacia_trapdoor`
+  - `birch_trapdoor`
+  - `warped_trapdoor`
+  - `crimson_trapdoor`
+  - `oak_trapdoor`
+  - `dark_oak_trapdoor`
+  - `jungle_trapdoor`
+  - `spruce_trapdoor`
+  - `iron_trapdoor`
 - **All buttons**
   - `stone_button`
   - `oak_button`
